@@ -5,10 +5,11 @@ This feature is currently only support on spigot.
 
 There are four parts to this.
 
-1. outgoing-chat
-2. incoming-command
-3. incoming-chat
-4. incoming-tab
+1. [outgoing-chat](https://github.com/True-cc/SPYgotUtils/wiki/chat-filter.yml/_edit#outgoing-chat)
+2. [incoming](https://github.com/True-cc/SPYgotUtils/wiki/chat-filter.yml/_edit#incoming)
+    1. [incoming-command](https://github.com/True-cc/SPYgotUtils/wiki/chat-filter.yml/_edit#command)
+    2. [incoming-chat](https://github.com/True-cc/SPYgotUtils/wiki/chat-filter.yml/_edit#chat)
+    3. [incoming-tab](https://github.com/True-cc/SPYgotUtils/wiki/chat-filter.yml/_edit#tab)
 
 ## All of them
 
@@ -47,8 +48,8 @@ Will check for and optionally cancel or modify chat going from the server to the
 ## incoming
 
 Additional variables for incoming-chat and incoming-tab:<br>
-label - The label of the command (with the `/` included)
-name - Name of the player (probably should remove)
+label - The label of the command (with the `/` included)<br>
+name - Name of the player (probably should remove)<br>
 args - The arguments of the command or message
 
 It's also going through a preprocessor that does an arg placeholder replacement.<br>
