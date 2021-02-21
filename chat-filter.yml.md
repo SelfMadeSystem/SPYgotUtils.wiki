@@ -77,6 +77,8 @@ Happens when the player sends a chat not starting with `/`
 Nothing special.
 
 ### tab
+Occurs when the server sends back a list of completions when the player presses [tab] in chat.
+
 Additional variables:
 completions - The completions that would normally be sent to the player.
 
