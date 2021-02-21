@@ -44,10 +44,31 @@ Will check for and optionally cancel or modify chat going from the server to the
 `is-json` is not implemented yet.
 
 
-## incoming-command
+## incoming
+
+Additional variables for incoming-chat and incoming-tab:<br>
+label - The label of the command (with the `/` included)
+name - Name of the player (probably should remove)
+args - The arguments of the command or message
+
+It's also going through a preprocessor that does an arg placeholder replacement.<br>
+For ex: Let's say the chat is  /w Brandon Hello. How are you?<br>
+
+%0% is replaced with     Brandon<br>
+%1% is replaced with     Hello.<br>
+%0-1% is replaced with   Brandon Hello.<br>
+%1+% is replaced with    Hello. How are you?<br>
+%6% is replaced with nothing since there's nothing at that arg<br>
+%3-7% is replaced with   are you?<br>
+%2+% is replaced with    How are you?
+
+These are replaced both in strings and as variables.<br>
+This is a preprocessor that happens before python code is executed. Don't ask me why I kept it.
+
+### command
 
 
-## incoming-chat
+### chat
 
 
-## incoming-tab
+### tab
