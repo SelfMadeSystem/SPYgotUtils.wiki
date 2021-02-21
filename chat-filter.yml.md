@@ -35,7 +35,7 @@ outgoing-chat:
     cancel: false # Don't cancel; it is their flag.
     replacement: '"&cOwO:&7 " + player.getName() + " failed: " + msg[msg.find(" failed ") + 8:msg.find(".")] + " with VL: "
     + msg[msg.find("VL:") + 4:] + "&a %player_x% %player_y% %player_z%"'
-    is-json: false # The replacement is not json. Only for outgoing-chat
+    is-json: false # The replacement is not json. Only for outgoing-chat. Not implemented
     # execute-commands: [] # Executed when check got triggered.
 ```
 
@@ -67,9 +67,17 @@ These are replaced both in strings and as variables.<br>
 This is a preprocessor that happens before python code is executed. Don't ask me why I kept it.
 
 ### command
+Happens when the player sends a chat starting with `/`
 
+Nothing special.
 
 ### chat
+Happens when the player sends a chat not starting with `/`
 
+Nothing special.
 
 ### tab
+Additional variables:
+completions - The completions that would normally be sent to the player.
+
+`replacement` should return an iterable, for ex a list.
